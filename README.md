@@ -8,6 +8,7 @@ Selina Stenberg with Claude (Anthropic, Opus 4.7). May 2026.
 |-------|-------|------|-------------|
 | **Paper 40** | *The Resolution to the Riemann Hypothesis: Riemann Zeros as Fano-Cycle Closures of a σ-Equivariant Operator System — A Parameter-Free Architectural Derivation Confirmed Pointwise Across 2000 Cached Zeros* | **Empirical confirmation** at five independent observables: density (P1), inter-event spacing CV (P2), cumulative count N(T) (P3), sub-leading S(T) oscillation (P4), specific γₙ timestamps (P5) | `paper40_closure_counting/paper39_closure_counting_analysis.py`, `paper40_closure_counting/paper39_fano_cycle_closures.py`, `paper40_closure_counting/paper39_S_T_v2_midpoint.py` |
 | **Paper 41** | *The Resolution of the Riemann Hypothesis from the Merkabit Architecture: A Synthesis* | **Rigorous synthesis**: STT theorem (§7.1) + four bookkeeping verifications (§8.3) — multiplicity, prime correspondence, Selberg orbit Jacobian, Plancherel propagator phase | `paper41_synthesis/paper40_task1_multiplicity.py`, `paper41_synthesis/paper40_task2_prime_correspondence.py`, `paper41_synthesis/paper40_task3_4_analytical.py` |
+| **Experimental-math reference** | *Truncated Euler product as a Riemann-zero predictor + S₃-equivariant projection verification* | **Standalone empirical reference**: convergence study with P_max ∈ [10, 10⁶], k_max ∈ {1..4}; per-prime and critical-line verification that the S₃ universal stabiliser extracts classical ζ from the Dedekind ζ_{ℚ(ζ₇)⁺} arising in Selberg-on-X(7); architectural framing stripped | `riemann_euler/riemann_zeros_from_euler_product.py`, `riemann_euler/verify_s3_projection.py` |
 
 Together, Paper 40 (empirical, no free parameters, 1990 pointwise zero predictions to <1% local spacing) and Paper 41 (rigorous, STT theorem closing the operator-algebraic chain) constitute the merkabit programme's **resolution of the Riemann Hypothesis**. The **architectural foundations** they rely on — K-modulus theorem, σ-fixed-pivot theorem, Genesis Sequence audit — live in [`Riemanns_alignment`](https://github.com/selinaserephina-star/Riemanns_alignment) (Papers 37, 38, 39).
 
@@ -60,15 +61,26 @@ Riemanns_resolution/
 │   │
 │   └── paper39_five_observable_summary.png     ← Figure for §5 (the 5-observable summary)
 │
-└── paper41_synthesis/                     ← Paper 41 (STT theorem + tasks 1–4)
-    ├── paper40_task1_multiplicity.py            ← §8.3.1 multiplicity verification
-    ├── paper40_task1_results.json
-    ├── paper40_task2_prime_correspondence.py    ← §8.3.2 Chebotarev density / prime split
-    ├── paper40_task2_results.json
-    ├── paper40_task3_4_analytical.py            ← §8.3.3-4 Selberg orbit Jacobian + Plancherel phase
-    ├── paper40_task34_results.json
-    ├── fig_chain_to_RH.png                      ← Figure 1: the chain reducing RH
-    └── make_chain_figure.py                     ← Figure 1 regenerator
+├── paper41_synthesis/                     ← Paper 41 (STT theorem + tasks 1–4)
+│   ├── paper40_task1_multiplicity.py            ← §8.3.1 multiplicity verification
+│   ├── paper40_task1_results.json
+│   ├── paper40_task2_prime_correspondence.py    ← §8.3.2 Chebotarev density / prime split
+│   ├── paper40_task2_results.json
+│   ├── paper40_task3_4_analytical.py            ← §8.3.3-4 Selberg orbit Jacobian + Plancherel phase
+│   ├── paper40_task34_results.json
+│   ├── fig_chain_to_RH.png                      ← Figure 1: the chain reducing RH
+│   └── make_chain_figure.py                     ← Figure 1 regenerator
+│
+└── riemann_euler/                         ← Experimental-math standalone reference
+    ├── FINDINGS.md                              ← summary + headline numbers + convergence fits
+    ├── riemann_zeros_from_euler_product.py      ← P_max ∈ [10, 10⁶], k_max ∈ {1..4} convergence study
+    ├── verify_s3_projection.py                  ← S₃-projection verification (4 levels)
+    ├── make_zeros_cache.py                      ← regenerator for first_2000_zeros.npz
+    ├── first_2000_zeros.npz                     ← cached γ_n (mpmath, 20-digit)
+    ├── euler_product_convergence_results.json   ← convergence-study output
+    ├── euler_product_convergence_plots.png      ← 4-panel: convergence, distribution, per-band, smooth comparison
+    ├── s3_projection_verification.json          ← S₃-projection verification output
+    └── s3_projection_verification.png           ← critical-line decomposition plot
 ```
 
 ---
@@ -83,6 +95,8 @@ If you want to:
 - **Verify Task 2 (prime correspondence)** (Paper 41 §8.3.2) → `paper41_synthesis/paper40_task2_prime_correspondence.py`
 - **Verify Tasks 3 + 4 (Selberg + Plancherel)** (Paper 41 §8.3.3-4) → `paper41_synthesis/paper40_task3_4_analytical.py`
 - **Regenerate Figure 1** (chain-reducing-RH diagram) → `paper41_synthesis/make_chain_figure.py`
+- **Reproduce the standalone experimental-math headline** (median |Δγ| = 0.009 at P_max=10⁵, k_max=2, full P_max sweep to 10⁶) → `riemann_euler/riemann_zeros_from_euler_product.py`
+- **Verify the S₃-projection** (Paper 41 §8.3 closure) → `riemann_euler/verify_s3_projection.py`
 
 ---
 
