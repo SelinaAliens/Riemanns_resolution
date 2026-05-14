@@ -1,0 +1,67 @@
+{
+  "description": "Paper 40 Task 1 \u2014 PSL(2,7) multiplicity check for L\u00b2(X(7)) lift",
+  "PSL(2,7)_order": 168,
+  "class_sizes": [
+    1,
+    21,
+    56,
+    42,
+    24,
+    24
+  ],
+  "class_orders": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    7
+  ],
+  "irrep_dimensions": [
+    1,
+    3,
+    3,
+    6,
+    7,
+    8
+  ],
+  "merkabit_substrate_decomposition": {
+    "chi_1 (trivial)": 3,
+    "chi_3": 1,
+    "chi_3'": 1,
+    "chi_6": 3,
+    "chi_7": 3,
+    "chi_8": 2
+  },
+  "permutation_decompositions": {
+    "56-vertex": {
+      "chi_1 (trivial)": 1,
+      "chi_3": 1,
+      "chi_3'": 1,
+      "chi_6": 2,
+      "chi_7": 3,
+      "chi_8": 2
+    },
+    "7-Fano-point": {
+      "chi_1 (trivial)": 1,
+      "chi_3": 0,
+      "chi_3'": 0,
+      "chi_6": 1,
+      "chi_7": 0,
+      "chi_8": 0
+    },
+    "8-point": {
+      "chi_1 (trivial)": 1,
+      "chi_3": 0,
+      "chi_3'": 0,
+      "chi_6": 0,
+      "chi_7": 1,
+      "chi_8": 0
+    }
+  },
+  "L2_X7_holomorphic_diff_decomp": {
+    "reference": "Elkies 1998, \u00a76",
+    "H^0(X(7), Omega)": "chi_3 (3-dim PSL(2,7) irrep)",
+    "dimension": 3
+  }
+}

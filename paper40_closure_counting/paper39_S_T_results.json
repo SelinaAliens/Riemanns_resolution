@@ -1,0 +1,121 @@
+{
+  "description": "Paper 39 S(T) sub-leading oscillation test",
+  "n_zeros": 2000,
+  "T_grid_size": 5000,
+  "T_range": [
+    15.0,
+    2500.0
+  ],
+  "n_primes": 9592,
+  "p_max": 99991.0,
+  "overall_correlation_raw": 0.9191449720127116,
+  "overall_correlation_smoothed": 0.2960791299581335,
+  "residual_smoothed_stats": {
+    "mean": 0.0016997705386438508,
+    "std": 0.35454034173324406,
+    "max_abs": 1.1389650932881017,
+    "variance_ratio": 0.08193529380048947
+  },
+  "band_correlations": [
+    {
+      "T_lo": 15,
+      "T_hi": 100,
+      "correlation": 0.43092012090357273,
+      "std_S_emp": 0.023021298125980458,
+      "std_S_arch": 0.3637255655042027,
+      "std_residual": 0.3544145936608839
+    },
+    {
+      "T_lo": 100,
+      "T_hi": 250,
+      "correlation": 0.292925413065809,
+      "std_S_emp": 0.02947465407280609,
+      "std_S_arch": 0.34765559348775665,
+      "std_residual": 0.3401910299951216
+    },
+    {
+      "T_lo": 250,
+      "T_hi": 500,
+      "correlation": 0.3386861722889421,
+      "std_S_emp": 0.02739877643049485,
+      "std_S_arch": 0.35284516241474684,
+      "std_residual": 0.34453140209048605
+    },
+    {
+      "T_lo": 500,
+      "T_hi": 1000,
+      "correlation": 0.3499502049746607,
+      "std_S_emp": 0.02633596642712872,
+      "std_S_arch": 0.3549615548126488,
+      "std_residual": 0.3466243508505783
+    },
+    {
+      "T_lo": 1000,
+      "T_hi": 1500,
+      "correlation": 0.2501661838051003,
+      "std_S_emp": 0.03323585331343783,
+      "std_S_arch": 0.36386567052234364,
+      "std_residual": 0.35700439164622033
+    },
+    {
+      "T_lo": 1500,
+      "T_hi": 2000,
+      "correlation": 0.31482679075767045,
+      "std_S_emp": 0.02613388844027432,
+      "std_S_arch": 0.36881327377403833,
+      "std_residual": 0.3614377944824196
+    },
+    {
+      "T_lo": 2000,
+      "T_hi": 2500,
+      "correlation": 0.2766287460372869,
+      "std_S_emp": 0.029494956471224625,
+      "std_S_arch": 0.3689521454850123,
+      "std_residual": 0.36190463417372476
+    }
+  ],
+  "cutoff_convergence": [
+    {
+      "cutoff": 10,
+      "p_max": 29.0,
+      "correlation": 0.41560093408262183,
+      "std_S_arch": 0.2848302194186111
+    },
+    {
+      "cutoff": 50,
+      "p_max": 229.0,
+      "correlation": 0.4034660105155977,
+      "std_S_arch": 0.334740425681039
+    },
+    {
+      "cutoff": 100,
+      "p_max": 541.0,
+      "correlation": 0.43861328971185226,
+      "std_S_arch": 0.3625151269828678
+    },
+    {
+      "cutoff": 500,
+      "p_max": 3571.0,
+      "correlation": 0.39342849975093375,
+      "std_S_arch": 0.3786643887174179
+    },
+    {
+      "cutoff": 1000,
+      "p_max": 7919.0,
+      "correlation": 0.3855446418705622,
+      "std_S_arch": 0.39497386553664626
+    },
+    {
+      "cutoff": 5000,
+      "p_max": 48611.0,
+      "correlation": 0.40766508492965514,
+      "std_S_arch": 0.4028322801940942
+    },
+    {
+      "cutoff": 9592,
+      "p_max": 99991.0,
+      "correlation": 0.38626034567147693,
+      "std_S_arch": 0.40650535220048817
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "description": "Paper 39 S(T) test v2 \u2014 midpoint evaluation",
+  "n_midpoints": 1999,
+  "T_range": [
+    17.5783823905,
+    2514.773170992243
+  ],
+  "correlation_overall": 0.9741464089181628,
+  "variance_explained_overall": 0.9437284416966135,
+  "std_S_emp_centered": 0.18843639087870453,
+  "std_S_arch": 0.19719574261039763,
+  "std_residual": 0.044700177598043615,
+  "band_results": [
+    {
+      "T_lo": 10,
+      "T_hi": 100,
+      "n_midpoints": 28,
+      "correlation": 0.5458039050641297,
+      "std_S_emp": 0.09110071205090152,
+      "std_S_arch": 0.14943126558049558,
+      "std_residual": 0.12557334134398077,
+      "variance_explained": -0.8999901868756917
+    },
+    {
+      "T_lo": 100,
+      "T_hi": 250,
+      "n_midpoints": 79,
+      "correlation": 0.9164379767766743,
+      "std_S_emp": 0.13743488254124328,
+      "std_S_arch": 0.14195235051987237,
+      "std_residual": 0.0572788332284577,
+      "variance_explained": 0.8263021773907867
+    },
+    {
+      "T_lo": 250,
+      "T_hi": 500,
+      "n_midpoints": 162,
+      "correlation": 0.9690292897272674,
+      "std_S_emp": 0.16221243433573437,
+      "std_S_arch": 0.1715965836433095,
+      "std_residual": 0.04257003483413533,
+      "variance_explained": 0.9311284705769881
+    },
+    {
+      "T_lo": 500,
+      "T_hi": 1000,
+      "n_midpoints": 379,
+      "correlation": 0.9755290843888812,
+      "std_S_emp": 0.18041661810745757,
+      "std_S_arch": 0.1886026468342777,
+      "std_residual": 0.04162159641337003,
+      "variance_explained": 0.9467788331569565
+    },
+    {
+      "T_lo": 1000,
+      "T_hi": 1500,
+      "n_midpoints": 421,
+      "correlation": 0.9800749672011491,
+      "std_S_emp": 0.1911552539157783,
+      "std_S_arch": 0.2013494522045252,
+      "std_residual": 0.040468643159484716,
+      "variance_explained": 0.9551807268876285
+    },
+    {
+      "T_lo": 1500,
+      "T_hi": 2000,
+      "n_midpoints": 448,
+      "correlation": 0.9793807653438714,
+      "std_S_emp": 0.19745637505450633,
+      "std_S_arch": 0.20405191845126763,
+      "std_residual": 0.04129231019797585,
+      "variance_explained": 0.95626833197362
+    },
+    {
+      "T_lo": 2000,
+      "T_hi": 2516,
+      "n_midpoints": 482,
+      "correlation": 0.9794601556400692,
+      "std_S_emp": 0.2026956659053052,
+      "std_S_arch": 0.2113439598457641,
+      "std_residual": 0.04283206071852067,
+      "variance_explained": 0.9553471674218951
+    }
+  ],
+  "note": "S_emp_centered = N_emp(T) - N_smooth(T) - 1/8 \u2248 S(T) classical. The -1/8 is the constant offset because N = \u03b8/\u03c0 + 1 + S(T) while N_smooth = \u03b8/\u03c0 + 7/8."
+}

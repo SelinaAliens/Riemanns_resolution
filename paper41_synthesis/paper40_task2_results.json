@@ -1,0 +1,53 @@
+{
+  "description": "Paper 40 Task 2 \u2014 Prime correspondence in Z[\u03b6_7]^+",
+  "real_cubic_subfield": {
+    "name": "Q(\u03b6_7)^+ = Q(2 cos(2\u03c0/7))",
+    "discriminant": 49,
+    "galois_group": "Z/3",
+    "class_number": 1
+  },
+  "primes_tested_below": 1000,
+  "total_primes": 168,
+  "order_distribution_mod_7": {
+    "3": 53,
+    "6": 59,
+    "None": 1,
+    "2": 27,
+    "1": 28
+  },
+  "splitting_primes_count": 81,
+  "splitting_density_empirical": 0.48214285714285715,
+  "splitting_density_theoretical": 0.5,
+  "first_30_splitting_primes": [
+    2,
+    11,
+    23,
+    29,
+    37,
+    43,
+    53,
+    67,
+    71,
+    79,
+    107,
+    109,
+    113,
+    127,
+    137,
+    149,
+    151,
+    163,
+    179,
+    191,
+    193,
+    197,
+    211,
+    233,
+    239,
+    263,
+    277,
+    281,
+    317,
+    331
+  ]
+}
