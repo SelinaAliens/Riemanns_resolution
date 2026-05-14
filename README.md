@@ -69,7 +69,14 @@ Riemanns_resolution/
 │   ├── paper40_task3_4_analytical.py            ← §8.3.3-4 Selberg orbit Jacobian + Plancherel phase
 │   ├── paper40_task34_results.json
 │   ├── fig_chain_to_RH.png                      ← Figure 1: the chain reducing RH
-│   └── make_chain_figure.py                     ← Figure 1 regenerator
+│   ├── make_chain_figure.py                     ← Figure 1 regenerator
+│   │
+│   └── figures/                                 ← Additional Paper 41 figures
+│       ├── fig2_three_stratum.png               ← §2.3 — S₃-invariant three-stratum decomposition of PSL(2,7)
+│       ├── fig5_cyclotomic_lattice.png          ← §2.2 — cyclotomic unification ℚ(ζ₂₁) lattice
+│       ├── fig6_prime_classification.png        ← §5.3 — Frobenius classification of primes in ℚ(ζ₇)⁺
+│       ├── fig8_two_axis_splane.png             ← §1.3, §7.2 — two-axis reading of the s-plane
+│       └── make_fig*.py                         ← regenerator scripts for each
 │
 └── riemann_euler/                         ← Experimental-math standalone reference
     ├── FINDINGS.md                              ← summary + headline numbers + convergence fits
